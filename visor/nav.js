@@ -1,7 +1,7 @@
 // nav.js: barra superior y pie comunes a todas las páginas del visor (va con nav.css).
 // Se carga al final del <body>. Arma:
 //   · una barra fija de 48 px con la marca, las secciones del tablero (Mapa, La licitación, Cuando se modifica,
-//     Antes y después) y la página «Temas de RITP»;
+//     Antes y después) y las páginas extra de PAGINAS (en la rama datos-actuales no hay ninguna);
 //   · un pie con los logos de CATLEC y del DII UdeC, los mismos enlaces y el texto del <footer class="pie"> de la
 //     página (si existe), que se traslada adentro.
 // En el tablero (index.html) los enlaces de sección hacen scroll sin tocar el #hash, porque ahí el tablero guarda su
@@ -19,7 +19,7 @@
     { id: "modifica", texto: "Cuando se modifica" },
     { id: "antes-despues", texto: "Antes y después" },
   ];
-  const PAGINAS = [{ id: "temas", ruta: "matriz/index.html", texto: "Temas de RITP" }];
+  const PAGINAS = [];   // rama datos-actuales: sin la página «Temas de RITP» (matriz)
 
   // compara rutas sin query ni hash y tratando «carpeta/» igual que «carpeta/index.html»
   const rutaComparable = href => decodeURI(new URL(href, location.href).pathname).replace(/index\.html$/, "");

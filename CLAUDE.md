@@ -12,6 +12,8 @@ El clon tiene dos partes:
 
 Para saber si funciona, se mide si **entrega los mismos valores que el artefacto**, con `scripts/validar.py`. Todo el texto (UI, código, informes) va en español.
 
+> **Rama `datos-actuales`.** Tablero con los árboles regenerados, no clon fiel. Sin matriz de RITP: `07_matriz.py` no se corre, se quitó `visor/matriz/` y `nav.js` ya no enlaza «Temas de RITP». Sin validación: `generar.py` corre solo `05_tablero` y `06_antes_despues`, porque con datos nuevos los valores no calzan con el original por diseño. `entrada/` se reemplaza con los árboles nuevos. El clon fiel, congelado al 24/11, sigue en `main`.
+
 `ESPEC.md` es el contrato completo. Ahí están el esquema de cada campo de los tres `.js` y las reglas deducidas. Léelo antes de tocar un generador.
 
 ## Comandos
