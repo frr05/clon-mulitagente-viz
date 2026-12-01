@@ -12,6 +12,8 @@ El clon tiene dos partes:
 
 Para saber si funciona, se mide si **entrega los mismos valores que el artefacto**, con `scripts/validar.py`. Todo el texto (UI, código, informes) va en español.
 
+> **`visor-actual/`** es una copia de `visor/` de la rama `datos-actuales` (tablero con los árboles del 30/11, sin matriz de RITP), para publicarla en GitHub Pages junto al clon fiel. No se genera desde `main`: se actualiza copiando `visor/` de esa rama. No la toques al trabajar en el clon fiel.
+
 `ESPEC.md` es el contrato completo. Ahí están el esquema de cada campo de los tres `.js` y las reglas deducidas. Léelo antes de tocar un generador.
 
 ## Comandos
