@@ -1,6 +1,6 @@
 # Fuente de los datos
 
-Copiados de `frr05/Arbol-Rutas-` (pipeline MT con Muse Spark, sin OCR), rama `nodos-spark`, commit `c2cf8c8669b539ea1d43ce28802850c1c006879f`, carpeta «Concesión Américo Vespucio Oriente Príncipe de Gales _ Los Presidentes», el 2026-11-23. Árbol generado el 2026-11-23 12:49 (3789 nodos); la verificación del pipeline (`revision/verificacion.md`) terminó en OK.
+Copiados de `frr05/Arbol-Rutas-` (pipeline MT con Muse Spark, sin OCR), rama `reglas-24-11`, commit `34c3a8ac4e5e166c84d6933422c93ce67f87393d`, carpeta «Concesión Américo Vespucio Oriente Príncipe de Gales _ Los Presidentes», el 2026-11-30. Árbol generado el 2026-11-30 20:03; la verificación del pipeline (`revision/verificacion.md`) terminó en OK. Las cinco concesiones están regeneradas con las mismas reglas (código de `e67ecab`, 24/11).
 
 | Archivo | Origen en Arbol-Rutas- |
 |---|---|
@@ -9,4 +9,4 @@ Copiados de `frr05/Arbol-Rutas-` (pipeline MT con Muse Spark, sin OCR), rama `no
 | bases.json | cache/estructura/bases.json |
 | fragmentos/, texto/ | cache/fragmentos/, cache/texto/ |
 
-No hay vectores bge-m3 (`EMBEDDINGS_AVO.npz`) para esta concesión, así que el grafo no tiene relaciones de similitud ni «artículos más parecidos», y los grupos salen solo de las citas entre artículos.
+Sin vectores bge-m3: el tablero usa tf-idf + LSA y la rama `datos-actuales` no tiene matriz.
